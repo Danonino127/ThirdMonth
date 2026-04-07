@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz 3 Meses ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div id="app">
+
+  <!-- PUZZLE SCREEN -->
+  <div id="puzzle-screen">
+    <h1 class="screen-title">Mensaje oculto</h1>
+    <p class="screen-sub">Responde cada pregunta para descifrar el mensaje</p>
+
+    <div id="progress-wrap">
+      <div id="progress-track"><div id="progress-fill"></div></div>
+      <span id="step-count">1 / 5</span>
+    </div>
+
+    <div id="slots-row"></div>
+    <div id="question-text"></div>
+    <div id="options-grid"></div>
+    <div id="feedback"></div>
+  </div>
+
+  <!-- REVEAL SCREEN -->
+  <div id="reveal-screen">
+    <div class="envelope-wrap">
+      <div class="envelope">
+        <div class="env-body">
+          <div class="env-flap"></div>
+          <div class="env-bottom"></div>
+          <div class="env-left"></div>
+          <div class="env-right"></div>
+          <span class="env-heart">❤️</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-card">
+      <span class="reveal-badge">✦ Mensaje desbloqueado ✦</span>
+      <div class="reveal-title">Feliz 3 meses ❤️</div>
+      <div class="reveal-divider"></div>
+      <p class="reveal-msg">
+        Desde enero contigo, todo cambió para bien.<br>
+        Tres meses a tu lado han sido los <strong>mejores de mi vida</strong>.<br><br>
+        Gracias por tu cariño, tu amor y por todo lo que hemos vivido,<br>
+        puppito. Eres exactamente el niño que siempre soñé. 🌹
+      </p>
+      <div class="reveal-divider"></div>
+      <p class="reveal-sig">Con todo mi amor, siempre tuyo 💕</p>
+            <a class="song-btn" href="https://youtu.be/M-CgYjaa8i4?si=oL7ZAYDpKjDfTERe" target="_blank" rel="noopener">
+        <span class="song-icon">▶</span>
+        <span class="song-info">
+          <span class="song-label">Canción para ti</span>
+          <span class="song-name">De enero a diciembre — escúchala 🎵</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
